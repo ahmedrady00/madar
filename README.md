@@ -25,6 +25,4 @@
 ## 🔗 الروابط
 
 - 🗂 **المستودع:** https://github.com/ahmedrady00/madar
-- ⬇️ **التحميل المباشر:** https://github.com/ahmedrady00/madar/releases/latest/download/Madar-1.7.3.exe
-
-**هيا بنا!** ✨
+- ⬇️ **التحميل المباشر:** https://github.com/ahmedrady00/madar/releases/latest/download/Madar-1.7.4.exe
