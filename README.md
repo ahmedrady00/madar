@@ -1,5 +1,7 @@
 # Madar for Windows — World News at Your Fingertips
 
+**[قيّم مدار من 1 إلى 5 واكتب تعليقك | Rate Madar and leave a comment](https://github.com/ahmedrady00/madar/discussions/1)**
+
 Madar is a lightweight, fast, and distraction-free Windows desktop application that aggregates local, regional, and international news from reliable, official sources into a single unified feed. Built with simplicity and speed in mind, it prioritizes full keyboard navigation and seamless screen-reader compatibility.
 
 ## Key Features
